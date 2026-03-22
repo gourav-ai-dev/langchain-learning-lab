@@ -1,0 +1,7 @@
+LangChain is a framework for building applications powered by large language models (LLMs).
+
+It helps developers combine LLMs with external data sources such as APIs, databases, and documents.
+
+LangChain was created by Harrison Chase.
+
+It is widely used for building AI-powered applications like chatbots, assistants, and knowledge systems.

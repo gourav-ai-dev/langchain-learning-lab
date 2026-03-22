@@ -1,0 +1,5 @@
+AI agents are systems that can perceive their environment, make decisions, and take actions.
+
+Embeddings are numerical representations of text used for similarity search.
+
+Vector databases store embeddings and allow fast retrieval of similar data.
